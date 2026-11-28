@@ -57,7 +57,7 @@ spades.fasta --the raw assembler output before Shovill’s clean-up.(Ignore it u
 
 #Read the assembly properly
 seqfu stats assembly/contigs.fa
-## look at the contig headers, which carry length and coverage:
+##look at the contig headers, which carry length and coverage:
 grep ">" assembly/contigs.fa
 
 #to look at the assembly graph --use Bandage(https://rrwick.github.io/Bandage/) 
