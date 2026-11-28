@@ -5,7 +5,7 @@ RUN=SRR28477793
 echo $RUN
 
 Confirm before downloading --Ask ENA what this run contains: 
-#curl -sS "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=$RUN&result=read_run&fields=instrument_model,library_layout,read_count,base_count,fastq_ftp,fastq_md5&format=tsv"
+###curl -sS "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=$RUN&result=read_run&fields=instrument_model,library_layout,read_count,base_count,fastq_ftp,fastq_md5&format=tsv"
 
 1.To download from ENA :
 #curl -sS "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=$RUN&result=read_run&fields=fastq_ftp&format=tsv" \
