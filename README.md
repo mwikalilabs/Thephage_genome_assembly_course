@@ -60,14 +60,14 @@ seqfu stats assembly/contigs.fa
 ## look at the contig headers, which carry length and coverage:
 grep ">" assembly/contigs.fa
 
-## to look at the assembly graph --use Bandage(https://rrwick.github.io/Bandage/) 
+#to look at the assembly graph --use Bandage(https://rrwick.github.io/Bandage/) 
 
 a)check if its really a phage genome?
 ##Is it supported by the data? Put the reads back on it and look at the coverage.
 minimap2 -ax sr phage_raw.fasta \        #tells minimap2 that these are short paired reads
   reads/trimmed_1.fastq.gz reads/trimmed_2.fastq.gz \
   | samtools sort -o mapped.bam          # writes a BAM file  a compressed, sorted record of where every read landed.
-samtools index mapped.bam
+samtools index mapped.ba
 
 #How many reads belong to your phage
 samtools flagstat mapped.bam
