@@ -60,7 +60,7 @@ seqfu stats assembly/contigs.fa
 ## look at the contig headers, which carry length and coverage:
 grep ">" assembly/contigs.fa
 
-#look at the assembly graph --use Bandage(https://rrwick.github.io/Bandage/) 
+## to look at the assembly graph --use Bandage(https://rrwick.github.io/Bandage/) 
 
 a)check if its really a phage genome?
 ##Is it supported by the data? Put the reads back on it and look at the coverage.
